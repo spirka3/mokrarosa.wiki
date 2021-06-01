@@ -8,8 +8,9 @@ Projekt je velmi podobny s robotom Mokrarosa, ktory vznikol na letnom sustreden�
 Respektíve Cheetah má zatiaľ totožný kód, ktorý bol nasadení pre robota Mokrarosa. Je však celý v novom tele.  
 
 Zoznam súčiastok a návod na ich zapojenie nájdete v [Wiki pre robota Mokrarosa](https://github.com/Robotics-DAI-FMFI-UK/mokrarosa/wiki)  
+Na obrazku prikladám ešte zapojenie, ktoré je špecifické pre robota Cheetah
 
-V tejto Wiki môžete dočítať o pokračujem s návodom [ako pripojiť robota do počítača](https://github.com/spirka3/mokrarosa/wiki/1.-PuTTY) a ako používať ovládanie v rôznych režimoch, ktoré sú k dispozícii:  
+V tejto Wiki môžete dočítať o tom [ako pripojiť robota do počítača](https://github.com/spirka3/mokrarosa/wiki/1.-PuTTY) a ako používať ovládanie v rôznych režimoch, ktoré sú k dispozícii:  
 [Control mode](https://github.com/spirka3/mokrarosa/wiki/2.-Control-mode)   
 [Edit mode](https://github.com/spirka3/mokrarosa/wiki/3.-Edit-mode)  
 [Debug mode](https://github.com/spirka3/mokrarosa/wiki/4.-Debug-mode)  
