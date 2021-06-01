@@ -16,5 +16,3 @@ V tejto Wiki môžete dočítať o pokračujem s návodom [ako pripojiť robota 
 [Mobile mode](https://github.com/spirka3/mokrarosa/wiki/5.-Mobile-mode)
 
 Navyše tu nájdete [návod ako si pomôcť pri vytváraní sekvencií s programom FreeCAD](https://github.com/spirka3/mokrarosa/wiki/6.-FreeCAD-tutorial)  
-
-Rovnakými návodmi sa dajú používať oba spomenuté roboty
