@@ -1,1 +1,0 @@
-Odkaz na pôvodný projekt: https://github.com/Robotics-DAI-FMFI-UK/mokrarosa
