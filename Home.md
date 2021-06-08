@@ -3,6 +3,7 @@
 ![cheetah](https://github.com/spirka3/mokrarosa/blob/master/img/cheetah.png)
 
 
+> [Cheetah v akcii (video s jednoduchými pohybmi)](https://drive.google.com/file/d/1HasS9n5hBQTKb4SvpeTUZewTP2wu1u6Z/view?usp=sharing) 
 
 Projekt je podobný s robotom Mokrarosa, ktorý vznikol na letnom sustredení Talentovanej Mladeze (2019). 
 
