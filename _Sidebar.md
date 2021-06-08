@@ -1,3 +1,4 @@
+[Home](https://github.com/spirka3/mokrarosa/wiki)  
 [1. PuTTY](https://github.com/spirka3/mokrarosa/wiki/1.-PuTTY)  
 [2. Control mode](https://github.com/spirka3/mokrarosa/wiki/2.-Control-mode)   
 [3. Edit mode](https://github.com/spirka3/mokrarosa/wiki/3.-Edit-mode)  
