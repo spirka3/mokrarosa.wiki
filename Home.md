@@ -1,5 +1,8 @@
 # Vitajte na Wiki pre robota s menom Cheetah.
 
+
+https://github.com/spirka3/mokrarosa/wiki
+
 ![cheetah](https://github.com/spirka3/mokrarosa/blob/master/img/cheetah.png)
 
 
